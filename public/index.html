@@ -1,1 +1,101 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071426">
+  <title>SPD ATM Balance Scanner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="#" class="logo">SPD<span>.</span></a>
+    <span class="brand-name">ATM BALANCE SCANNER</span>
+    <button id="menuBtn" aria-label="Toggle menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="tag">SMART FINANCIAL TECHNOLOGY</div>
+      <h1>Know Your Card.<br><span>Protect Your Privacy.</span></h1>
+      <p>Identify your bank card and securely verify your account through authorized banking services. Your actual balance stays private.</p>
+      <a href="#scanner" class="primary-btn">Get Started →</a>
+    </section>
+
+    <section class="scanner" id="scanner">
+      <div class="section-heading">
+        <span>SPD CARD CHECK</span>
+        <h2>Card Identification</h2>
+        <p>Identify your card without storing confidential details.</p>
+      </div>
+
+      <div class="scan-card">
+        <label for="bank">Select your bank</label>
+        <select id="bank">
+          <option value="">Choose your bank</option>
+          <option>Access Bank</option>
+          <option>GTBank</option>
+          <option>Zenith Bank</option>
+          <option>FirstBank</option>
+          <option>UBA</option>
+          <option>Fidelity Bank</option>
+          <option>FCMB</option>
+          <option>Union Bank</option>
+          <option>Sterling Bank</option>
+          <option>Stanbic IBTC</option>
+          <option>Wema Bank</option>
+          <option>Polaris Bank</option>
+          <option>Ecobank</option>
+          <option>OPay</option>
+          <option>PalmPay</option>
+          <option>Moniepoint</option>
+        </select>
+
+        <div class="camera-box">
+          <video id="camera" autoplay playsinline hidden></video>
+          <p id="cameraMessage">Camera preview will appear here</p>
+        </div>
+
+        <button class="secondary-btn" id="cameraBtn">Open Camera</button>
+
+        <label class="consent">
+          <input type="checkbox" id="consent">
+          I authorize a demonstration verification request.
+        </label>
+
+        <button class="primary-btn full" id="verifyBtn">Verify Account Status</button>
+
+        <div id="result" class="result" hidden></div>
+
+        <p class="notice">DEMO MODE: This application does not currently connect to real bank accounts or verify actual funds.</p>
+      </div>
+    </section>
+
+    <section class="features">
+      <h2>Built Around Your Privacy</h2>
+      <div class="feature">
+        <h3>Secure identification</h3>
+        <p>Identify supported card networks without saving full card details.</p>
+      </div>
+      <div class="feature">
+        <h3>Private verification</h3>
+        <p>Designed to show verification status without exposing balances.</p>
+      </div>
+      <div class="feature">
+        <h3>Customer authorization</h3>
+        <p>Account holders remain in control of their banking permissions.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="logo">SPD<span>.</span></div>
+    <p>Creativity Is Intelligence.</p>
+    <p>© 2026 SPD Technologies. All rights reserved.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
