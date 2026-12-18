@@ -1,1 +1,17 @@
 
+{
+  "name": "spd-atm-balance-scanner",
+  "version": "1.0.0",
+  "description": "SPD secure Nigerian bank card identification platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
+
